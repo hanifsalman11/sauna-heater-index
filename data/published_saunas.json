@@ -933,5 +933,16 @@
     "adj_cu": 770,
     "stones": 90,
     "date": "2026-11-29"
+  },
+  {
+    "sauna_name": "8x10 Ft Commercial Sauna with Glass Door + Side Window (28 Sq Ft)",
+    "slug": "8x10-ft-commercial-sauna-with-glass-door-side-window-28-sq-ft-kw-breaker-calculator",
+    "title": "8x10 Ft Commercial Sauna with Glass Door + Side Window (28 Sq Ft) kW Heater, Adjusted Cubic Feet & Breaker Calculator (2026)",
+    "description": "Calculate exact sauna heater size (10.5 kW for 980 Adjusted Cu Ft / 560 Raw Cu Ft), 240V NEC breaker & wire (60A / 6/2 AWG or 4/2 AWG Copper + External Contactor Box), and 90 lbs olivine rocks for 8x10 Ft Commercial Sauna with Glass Door + Side Window (28 Sq Ft).",
+    "kw": 10.5,
+    "brk_a": 60,
+    "adj_cu": 980,
+    "stones": 90,
+    "date": "2026-11-30"
   }
 ]
