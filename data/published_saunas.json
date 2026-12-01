@@ -944,5 +944,27 @@
     "adj_cu": 980,
     "stones": 90,
     "date": "2026-11-30"
+  },
+  {
+    "sauna_name": "Huum Drop Sauna Stove",
+    "slug": "huum-drop-sauna-stove-kw-breaker-calculator",
+    "title": "Huum Drop Sauna Stove kW Heater, Adjusted Cubic Feet & Breaker Calculator (2026)",
+    "description": "Calculate exact sauna heater size (8.0 kW for 555 Adjusted Cu Ft / 315 Raw Cu Ft), 240V NEC breaker & wire (50A / 6/2 AWG Stranded Copper (90°C Rated)), and 60 lbs olivine rocks for Huum Drop Sauna Stove.",
+    "kw": 8.0,
+    "brk_a": 50,
+    "adj_cu": 555,
+    "stones": 60,
+    "date": "2026-12-01"
+  },
+  {
+    "sauna_name": "8x10 Ft Commercial Sauna with Full Panoramic Front Glass Wall (42 Sq Ft)",
+    "slug": "8x10-ft-commercial-sauna-with-full-panoramic-front-glass-wall-42-sq-ft-kw-breaker-calculator",
+    "title": "8x10 Ft Commercial Sauna with Full Panoramic Front Glass Wall (42 Sq Ft) kW Heater, Adjusted Cubic Feet & Breaker Calculator (2026)",
+    "description": "Calculate exact sauna heater size (10.5 kW for 1190 Adjusted Cu Ft / 560 Raw Cu Ft), 240V NEC breaker & wire (60A / 6/2 AWG or 4/2 AWG Copper + External Contactor Box), and 90 lbs olivine rocks for 8x10 Ft Commercial Sauna with Full Panoramic Front Glass Wall (42 Sq Ft).",
+    "kw": 10.5,
+    "brk_a": 60,
+    "adj_cu": 1190,
+    "stones": 90,
+    "date": "2026-12-01"
   }
 ]
