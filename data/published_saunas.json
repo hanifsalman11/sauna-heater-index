@@ -966,5 +966,16 @@
     "adj_cu": 1190,
     "stones": 90,
     "date": "2026-12-01"
+  },
+  {
+    "sauna_name": "8x10 Ft Commercial Sauna with Outdoor Uninsulated Cedar Barrel",
+    "slug": "8x10-ft-commercial-sauna-with-outdoor-uninsulated-cedar-barrel-kw-breaker-calculator",
+    "title": "8x10 Ft Commercial Sauna with Outdoor Uninsulated Cedar Barrel kW Heater, Adjusted Cubic Feet & Breaker Calculator (2026)",
+    "description": "Calculate exact sauna heater size (10.5 kW for 1032 Adjusted Cu Ft / 560 Raw Cu Ft), 240V NEC breaker & wire (60A / 6/2 AWG or 4/2 AWG Copper + External Contactor Box), and 90 lbs olivine rocks for 8x10 Ft Commercial Sauna with Outdoor Uninsulated Cedar Barrel.",
+    "kw": 10.5,
+    "brk_a": 60,
+    "adj_cu": 1032,
+    "stones": 90,
+    "date": "2026-12-02"
   }
 ]
